@@ -1,9 +1,12 @@
+Config
+ · TOML
 [theme]
 base = "light"
-primaryColor = "#0F4C3A"
-backgroundColor = "#F4F6F5"
+primaryColor = "#C8102E"
+backgroundColor = "#F6F6F4"
 secondaryBackgroundColor = "#FFFFFF"
-textColor = "#17211D"
-
+textColor = "#111418"
+ 
 [client]
 toolbarMode = "minimal"
+
